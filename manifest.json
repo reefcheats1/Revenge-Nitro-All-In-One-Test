@@ -1,0 +1,6 @@
+{
+  "name": "ProfileSwap",
+  "description": "Client-side custom avatar, banner, avatar decoration and profile colors from your own image/GIF URLs.",
+  "authors": [{ "name": "you" }],
+  "main": "index.js"
+}
